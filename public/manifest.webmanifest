@@ -1,0 +1,10 @@
+{
+  "name": "RescuePulse",
+  "short_name": "RescuePulse",
+  "description": "Report an injured street animal, fund verified vet care, or volunteer in Raipur.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#faf2f1",
+  "theme_color": "#faf2f1"
+}
